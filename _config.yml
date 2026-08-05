@@ -1,0 +1,14 @@
+# GitHub Pages（Jekyll）最小配置。
+# 用内置的 minima 主题——不引第三方 gem，Pages 的白名单里本来就有它，
+# 省掉「本地能构建、Pages 上构建失败」这类只在推上去之后才发现的问题。
+title: Famulus
+description: AI chat, notes, knowledge base, reading, and a local ledger — on your own device.
+theme: minima
+lang: en
+
+# 隐私政策与支持页要能被直接链接，不要被主题的分页/归档逻辑碰。
+exclude:
+  - README.md
+
+# Pages 默认会把 .md 渲染成 .html；ASC 里填的 URL 用不带扩展名的形式即可。
+permalink: pretty
