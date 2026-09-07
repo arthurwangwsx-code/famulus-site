@@ -2,7 +2,7 @@
 # 用内置的 minima 主题——不引第三方 gem，Pages 的白名单里本来就有它，
 # 省掉「本地能构建、Pages 上构建失败」这类只在推上去之后才发现的问题。
 title: Famulus
-description: AI chat, notes, knowledge base, reading, and a local ledger — on your own device.
+description: AI chat, local Markdown workspaces, and a personal knowledge base — with your data under your control.
 theme: minima
 lang: en
 

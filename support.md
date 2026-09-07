@@ -4,55 +4,50 @@ title: Famulus Support
 ---
 
 
-Bug, suggestion, or a privacy question — email me directly: **www.sheng.xing@gmail.com**
-
-I'm an independent developer; expect a reply within a few working days.
+For bugs, suggestions, or privacy questions, email: **www.sheng.xing@gmail.com**
 
 ---
 
-## Try these first
+## Common questions
 
-### Chat does nothing / spins forever
+### AI chat does not respond
 
-Famulus **ships no AI model of its own**. You need to supply your own provider API key.
+Famulus does not bundle model credits. Configure your own compatible AI provider and API key under Settings ▸ Models / API Keys.
+Common causes are exhausted quota, a revoked key, provider downtime, or a network-unreachable endpoint.
 
-Open Settings ▸ Models and confirm a valid key is there. If one is and it still fails, the usual causes are: the key is out of quota, the provider revoked it, or the custom endpoint you entered is unreachable.
+**Never email your API key.** Troubleshooting does not require the complete secret.
 
-### The dictation button does nothing
+### Dictation is unavailable
 
-It needs iOS 26 or later — dictation uses the system's on-device transcription, which older versions don't have.
+The current chat-dictation path uses the on-device Speech capabilities introduced in iOS 26, so it requires iOS 26 or later plus
+microphone permission. Older systems report the feature as unavailable rather than silently switching to a background recording path.
 
-Also check that Famulus has microphone access under Settings ▸ Privacy & Security ▸ Microphone. Transcription runs entirely on your device; no audio is uploaded.
+### Where are my notes?
 
-### Read-aloud stops when I lock the screen
+Notes are Markdown content kept in a local app workspace or a location you explicitly choose through the system file interface. The
+current App Store release does not require a proprietary Famulus cloud-storage format.
 
-It shouldn't. If it does, check that Famulus isn't restricted under Settings ▸ Privacy & Security, and that Low Power Mode is off — Low Power Mode throttles background audio.
+### How do I delete my data?
 
-### Where are my notes? Can I take them with me?
+Delete conversations/local content in the app, clear provider keys, or delete the app. Content you explicitly placed in an external
+file location must be removed from that location separately. For content already sent to an AI provider, use that provider's data
+management/deletion mechanisms.
 
-Yes. Notes are ordinary Markdown files. If you enabled iCloud they're in your own iCloud Drive — open them in Finder on a Mac, or any Markdown editor you like. **There is no export step, because they were never locked into a proprietary format.**
+### Why can't I find read-aloud, ledger, remote execution, or automation?
 
-### How do I delete everything?
-
-Deleting the app deletes all of its sandbox data — chat history, ledger, books, keys.
-
-If you enabled iCloud sync, your notes remain in your own iCloud account; manage them under Settings ▸ Apple Account ▸ iCloud.
-
-Conversation content that already reached an AI provider must be deleted through that provider. We hold no copy and cannot act on your behalf. See the [privacy policy](privacy-policy.md).
-
----
+Those capabilities are not part of Famulus 1.0's public App Store feature surface. The first release focuses on AI chat, a local
+Markdown workspace, a knowledge base, and built-in help/privacy documentation. Screen recording, background audio, downloaders,
+Computer Use, remote shell/MCP, and user-defined HTTP tools are also excluded from the public build.
 
 ## Requirements
 
-- iOS 17 or later
-- Dictation requires iOS 26
-- The AI chat features require your own model provider API key
+- iOS 16 or later
+- Current chat dictation requires iOS 26 or later
+- AI chat requires your own compatible provider API key
 
-## Reporting a bug — include these and it goes much faster
+## When reporting a bug, include
 
 - iOS version and device model
-- Famulus version (Settings ▸ About)
-- What you did, and what you expected instead
-- For chat issues: which provider (**never send me your key**)
-
-> ⚠️ **Never include your API key in an email.** Nothing about troubleshooting requires it.
+- Famulus version and build (Settings ▸ About)
+- Steps that triggered the issue, what happened, and what you expected
+- For provider issues: provider name only — **never send the complete API key**

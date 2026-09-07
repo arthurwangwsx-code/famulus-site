@@ -3,10 +3,10 @@ layout: page
 title: Famulus
 ---
 
-An assistant that keeps your AI conversations, notes, books, and spending in one place —
-with the data staying on your own device.
+An assistant for AI conversations, local Markdown workspaces, and a personal knowledge base —
+with your data staying under your control.
 
-一个把 AI 对话、笔记、读书和记账放在同一个地方的助手，数据留在你自己的设备上。
+一个整合 AI 对话、Markdown 本地工作区和个人知识库的助手，数据始终由你掌控。
 
 ## English
 
