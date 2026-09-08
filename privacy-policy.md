@@ -46,6 +46,15 @@ Famulus does not sell or bundle AI model credits. AI chat requires a compatible 
 - **To whom:** the provider or compatible endpoint you configured in Famulus, directly from your device and not through a developer server.
 - **How the provider processes it:** governed by that provider's terms and privacy policy, including account association, retention, and training policies.
 
+The current built-in provider choices include **DeepSeek** and **Anthropic**. You can also configure a compatible endpoint. Review the
+policy for the provider you select before sending personal or confidential information:
+
+- DeepSeek: [Privacy Policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) and
+  [Open Platform Terms](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html).
+  DeepSeek's current policy says inputs can include text, files, and photos, may be used to provide and improve the service and train
+  its technology, and may be processed and stored in the People's Republic of China.
+- Anthropic: [Privacy Policy](https://www.anthropic.com/legal/privacy).
+
 If you configure a self-hosted or third-party compatible endpoint, its operator may see request content. Use only endpoints you trust.
 
 ## 5. System permissions
@@ -77,7 +86,8 @@ authority that would let us delete it on the provider's behalf.
 ## 8. International processing
 
 Famulus does not relay AI requests through developer servers. Processing locations between you and an AI provider depend on the
-provider's infrastructure, your account, and regional policies. Review that provider's terms.
+provider's infrastructure, your account, and regional policies. For DeepSeek, the current provider policy states that personal data
+may be processed and stored in the People's Republic of China. Review the selected provider's current terms before use.
 
 ## 9. Security
 

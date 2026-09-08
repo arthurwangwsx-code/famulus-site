@@ -45,6 +45,15 @@ Famulus 自己不提供模型额度。使用 AI 对话需要配置兼容 Provide
 - **发送给谁：**你在 Famulus 中配置的 Provider 或自定义兼容 endpoint，设备直接连接，不经过开发者服务器。
 - **Provider 如何处理：**由你选择的 Provider 条款和隐私政策决定，包括账号关联、保留期限和训练政策。
 
+当前内置的 Provider 选项包括 **DeepSeek** 和 **Anthropic**，你也可以配置兼容 endpoint。发送个人或机密信息前，
+请先阅读所选 Provider 的政策：
+
+- DeepSeek：[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)和
+  [开放平台服务条款](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)。
+  DeepSeek 当前政策说明，输入可能包括文字、文件和照片，并可能用于提供/改进服务和训练其技术；相关个人数据
+  可能在中华人民共和国境内处理和存储。
+- Anthropic：[隐私政策](https://www.anthropic.com/legal/privacy)。
+
 如果你填写自建或第三方兼容 endpoint，该 endpoint 的运营者可能看到请求内容，请只使用你信任的服务。
 
 ## 5. 系统权限
@@ -76,7 +85,8 @@ Famulus 自己不提供模型额度。使用 AI 对话需要配置兼容 Provide
 ## 8. 跨境处理
 
 Famulus 不通过开发者服务器转发 AI 请求。你与所选 Provider 之间的数据处理地点取决于该 Provider 的基础设施、
-账户和地区政策，请阅读其条款。
+账户和地区政策。DeepSeek 当前政策说明，相关个人数据可能在中华人民共和国境内处理和存储。使用前请阅读
+所选 Provider 的最新条款。
 
 ## 9. 安全
 
